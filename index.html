@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deriva</title>
+  <meta name="description" content="Deriva: un experimento audiovisual, montado como un patch de sintetizador modular. Un mar de caracteres y un paisaje sonoro que se transforman con el oleaje, el tiempo y el aire reales de Donostia.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="src/estilo.css">
+</head>
+<body>
+  <div id="resplandor" aria-hidden="true"><canvas></canvas><canvas></canvas><canvas></canvas></div>
+  <canvas id="mar" aria-hidden="true"></canvas>
+  <canvas id="grano" aria-hidden="true"></canvas>
+
+  <button id="empezar" type="button">
+    <span class="titulo">Deriva</span>
+    <span class="pista">toca para escuchar</span>
+  </button>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
