@@ -110,22 +110,23 @@ El mapa de punta a punta: cada dato, lo que hace en el sonido y lo que ese sonid
 | Dato | En el sonido | En la imagen |
 |---|---|---|
 | **Mar de fondo**<br/><sub>altura, periodo y rumbo</sub> | Es <b>el reloj de todo</b>: la ola marca el tiempo del pad, la rompiente, los acordes, el eco y la percusión. El <b>pad</b> cambia de nota en algunos valles y se abre con la altura. La <b>rompiente</b> da un golpe en cada cresta si el mar es grande. Los <b>acordes</b> entran en una cresta. | Cada nota del pad siembra una bellota junto al centro. Cada golpe de la rompiente, un anillo grande. Cada nota de un acorde, una flor, y el acorde elige la simetría. Los graves aceleran la vida y engordan las celdas. |
-| **Mar de viento**<br/><sub>altura y dirección</sub> | <b>Campanas</b> en sus crestas, más cuanto más mar, paneadas según de dónde llega. Hace temblar el timbre del pad. | Cada campana, un pentominó R: pequeño y de vida larga y caótica, como la cola de una campana. Más lejos del centro cuanto más aguda. |
+| **Mar de viento**<br/><sub>altura y dirección</sub> | <b>Campanas</b> en sus crestas, más cuanto más mar, paneadas según de dónde llega. Hace temblar el timbre del pad. Con la mar picada, los <b>acordes</b> entran pulsados; con la mar llana, lentos. | Cada campana, un pentominó R: pequeño y de vida larga y caótica, como la cola de una campana. Más lejos del centro cuanto más aguda. |
 | **Marea**<br/><sub>nivel del mar ahora</sub> | El <b>sub</b> grave, más fuerte en pleamar. Sube el registro del pad y abre su filtro. | No siembra nada propio: llega como graves. Con pleamar, la vida va algo más deprisa y las celdas engordan. |
 | **Recorrido de la marea del día**<br/><sub>de la bajamar a la pleamar: vivas o muertas</sub> | <b>La tónica del día</b>: de fa (mareas muertas) a mi (vivas), por quintas. | <b>El color del día</b>: del verde azulado de las mareas más muertas al amarillo de las más vivas, pasando por azul, violeta, rojo y naranja. |
 | **Corriente**<br/><sub>velocidad</sub> | Cuánto se desafinan las voces entre sí y cuánto chorus llevan. | Indirecto: los batidos mueven el nivel y el brillo. |
-| **Temperatura del agua** | La forma de onda de los acordes: fría, senos o cuadrada; templada, sierra. | Con sierra hay más brillo: el color menos gris y la vida más inquieta. |
+| **Temperatura del agua** | La forma de onda de los acordes: fría, senos o cuadrada; templada, sierra. La altura del sol la funde con sus vecinas: de noche, más redonda; a mediodía, más rica. | Con sierra hay más brillo: el color menos gris y la vida más inquieta. |
 | **Previsión y segundo mar de fondo**<br/><sub>si el mar crece o mengua en 6 h</sub> | Un arpegio que sube o baja según vaya el mar, y un pulso al periodo del segundo mar. | Un planeador por nota del arpegio; una pareja de celdas por golpe. |
 
 ### El aire
 
 | Dato | En el sonido | En la imagen |
 |---|---|---|
-| **Viento**<br/><sub>velocidad, rachas y dirección</sub> | <b>La melodía del viento</b>: con más viento, más notas, más rápidas, más secas y con saltos. Las rachas desordenan el ritmo. La dirección, el paneo. También dispersa la nube de granos. | Cada nota, un planeador, que echa a andar. Con viento fuerte, muchos a la vez. |
+| **Viento**<br/><sub>velocidad, rachas y dirección</sub> | <b>La melodía del viento</b>: con más viento, más notas, más rápidas, más secas y con saltos. Las rachas desordenan el ritmo. La dirección, el paneo. También dispersa la nube de granos. En los <b>acordes</b>, abre más el filtro de cada nota y le da resonancia; las rachas les añaden un mordisco de FM. | Cada nota, un planeador, que echa a andar. Con viento fuerte, muchos a la vez. |
 | **Temperatura** | <b>El modo de la escala</b>: con frío, oscuro; con calor, luminoso. Cambia mientras suena. | El color de acento, la tinta de lo que nace: en modos oscuros, casi el complementario; en luminosos, un vecino más claro. |
 | **Lluvia**<br/><sub>milímetros y tipo</sub> | <b>Gotas</b> en instantes al azar, más con más lluvia. Con nieve son copos, suaves y largos; con granizo, piedras secas. | Cada gota, un parpadeo: tres celdas en fila que laten. |
 | **Tormenta**<br/><sub>código de tiempo</sub> | Cada <b>rayo</b> abre un instante el filtro de las nubes y trae su <b>trueno</b>, un golpe grave afinado en la tónica. | Cada trueno, polvo por todo el tablero. |
 | **Niebla**<br/><sub>visibilidad</sub> | La mezcla se apaga (el filtro se cierra) y crece la reverb. Con niebla espesa, una <b>sirena</b>. | Cada sirena, una línea desde el centro. Con el sonido apagado, el color se agrisa y la vida se calma. |
+| **Presión**<br/><sub>anticiclón o borrasca</sub> | El <b>ancho del pulso</b> de los acordes, cuando su forma es la cuadrada: con anticiclón, ancha y hueca; con borrasca, estrecha y nasal. También empuja el carácter del día. | No siembra nada propio: llega con las notas de los acordes. |
 | **Humedad y punto de rocío** | Con aire húmedo, la frase del lead se repite en <b>canon</b> hasta tres veces. El rocío fija el intervalo de un <b>dúo</b>. | Un parpadeo por cada nota del canon y del dúo. |
 
 ### El cielo
