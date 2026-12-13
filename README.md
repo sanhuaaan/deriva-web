@@ -143,7 +143,7 @@ El mapa de punta a punta: cada dato, lo que hace en el sonido y lo que ese sonid
 | Dato | En el sonido | En la imagen |
 |---|---|---|
 | **Ajetreo de la ciudad**<br/><sub>NO2 del tráfico, medido</sub> | <b>Solo la percusión</b>: cuántos golpes y su volumen. Por debajo de un 8 %, calla. También cuántas notas de cada acorde suenan. Toca al tempo de la ola: la ciudad no trae reloj propio. | Cada golpe grave, un anillo pequeño en el centro. Cada madera, una pareja de celdas que muere enseguida. Cada roce, polvo por fuera. |
-| **Bicis públicas**<br/><sub>Dbizi: las que se cogen y se dejan, al minuto</sub> | <b>Golpes de ruido en la percusión</b>, uno por bici: seco y agudo si la cogen, más grave y largo si la dejan. Caen a contratiempo, repartidos por el minuto siguiente, del lado de su estación. Suenan aunque el resto de la percusión calle. | Polvo por fuera, como los roces. |
+| **Bicis públicas**<br/><sub>Dbizi: las que se cogen y se dejan, al minuto</sub> | <b>Golpes de ruido en la percusión</b>, uno por bici: seco y agudo si la cogen, más grave y largo si la dejan. Caen a contratiempo, repartidos por el minuto siguiente, del lado de su estación. Suenan aunque el resto de la percusión calle; entonces, más lejos, casi todo eco. | Polvo por fuera, como los roces. |
 
 ### El día
 
