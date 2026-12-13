@@ -38,6 +38,7 @@ Hay tres clases de dato. Los **modelos** son previsiones calculadas para el punt
 | El aire | **Open-Meteo, API de tiempo** | Viento, lluvia, temperatura, nubes por capas, visibilidad, presión, humedad, rocío y código de tiempo | El instante actual | modelo |
 | El aire | **Estación de Santa Clara (Euskalmet), en la isla** | Viento, rachas, temperatura y radiación solar: cuánto sol pasa de verdad | Cada 10 min | medida |
 | La ciudad | **Estaciones de Easo y Ategorrieta (Gobierno Vasco)** | NO2 del tráfico: el ajetreo de la ciudad | Cada hora, con unas 2,5 h de retraso | medida |
+| La ciudad | **Dbizi, por CityBikes** | Bicis libres en cada una de las 70 estaciones: lo que cambia son las que se cogen y se dejan | Cada minuto | medida |
 | El cielo | **NOAA, índice Kp** | Actividad geomagnética, para la aurora | Cada 3 h | medida |
 | El cielo | **Cálculo en el navegador** | Sol, luna, estrellas y planetas a la vista desde Donostia | Con el reloj de quien mira | cálculo |
 | El día | **La fecha de Madrid** | La semilla: el azar de ese día, siempre el mismo | Una al día | cálculo |
@@ -142,6 +143,7 @@ El mapa de punta a punta: cada dato, lo que hace en el sonido y lo que ese sonid
 | Dato | En el sonido | En la imagen |
 |---|---|---|
 | **Ajetreo de la ciudad**<br/><sub>NO2 del tráfico, medido</sub> | <b>Solo la percusión</b>: cuántos golpes y su volumen. Por debajo de un 8 %, calla. También cuántas notas de cada acorde suenan. Toca al tempo de la ola: la ciudad no trae reloj propio. | Cada golpe grave, un anillo pequeño en el centro. Cada madera, una pareja de celdas que muere enseguida. Cada roce, polvo por fuera. |
+| **Bicis públicas**<br/><sub>Dbizi: las que se cogen y se dejan, al minuto</sub> | <b>Golpes de ruido en la percusión</b>, uno por bici: seco y agudo si la cogen, más grave y largo si la dejan. Caen a contratiempo, repartidos por el minuto siguiente, del lado de su estación. Suenan aunque el resto de la percusión calle. | Polvo por fuera, como los roces. |
 
 ### El día
 
@@ -276,6 +278,7 @@ Está pensada para verse y oírse en un ordenador. En un móvil solo enseña el 
 - Viento, temperatura y radiación medidos en la isla de Santa Clara: [Euskalmet](https://www.euskalmet.euskadi.eus/).
 - Oleaje y temperatura del agua medidos en la boya de Pasaia: [Puertos del Estado](https://www.puertos.es/).
 - Dióxido de nitrógeno medido en Donostia: red de calidad del aire del Gobierno Vasco ([Open Data Euskadi](https://opendata.euskadi.eus/)).
+- Bicis públicas de Donostia (Dbizi): [CityBikes](https://citybik.es/).
 - Índice Kp: [NOAA Space Weather Prediction Center](https://www.swpc.noaa.gov/).
 
 La letra del título es Michroma, con licencia OFL (en `src/fuentes/`).
