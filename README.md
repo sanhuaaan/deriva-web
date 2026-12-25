@@ -90,7 +90,7 @@ flowchart LR
 | **Pad** | El mar de fondo y la marea | Siempre; a ratos descansa |
 | **Rompiente** | El mar de fondo y la marea | En las crestas altas del mar de fondo |
 | **Sub** | El mar de fondo y la marea | Siempre; más fuerte en pleamar |
-| **Acordes** | El mar de fondo y la marea | Uno cada 4 a 11 s, en una cresta |
+| **Acordes** | El mar de fondo y la marea | En frases de hasta cuatro, uno por cresta de una serie de olas; luego callan |
 | **Campanas** | El mar de viento y el aire | Con mar de viento, en sus crestas |
 | **Melodía** | El mar de viento y el aire | Con viento de 3 km/h o más |
 | **Lluvia** | El cielo | Con lluvia, nieve o granizo |
@@ -100,7 +100,7 @@ flowchart LR
 
 Funciona como un sintetizador modular: los datos son las fuentes de control, y las voces y los efectos son los módulos. El **periodo de la ola es el reloj** de todo: marca cuándo cambia el pad, cuándo entra un acorde y a qué tempo va la percusión.
 
-Algunos días se montan además módulos de **la pared**: un lead que canta en los momentos del día, su canon, un dúo o un arpegio que sube o baja según crezca o mengüe el mar.
+Algunos días se montan además módulos de **la pared**: un lead que canta en los momentos del día, su canon, un dúo o un arpegio que sube o baja según crezca o mengüe el mar. Y cada pocos minutos ese lead toca un **solo**, con un sonido de metal con aire: empieza con una frase de acordes, toca una frase por ola buscando las notas de cada acorde y, cuando los acordes callan, cierra a solas.
 
 ## 4. Qué mueve qué
 
@@ -123,7 +123,7 @@ El mapa de punta a punta: cada dato, lo que hace en el sonido y lo que ese sonid
 | Dato | En el sonido | En la imagen |
 |---|---|---|
 | **Viento**<br/><sub>velocidad, rachas y dirección</sub> | <b>La melodía del viento</b>: con más viento, más notas, más rápidas, más secas y con saltos. Las rachas desordenan el ritmo. La dirección, el paneo. También dispersa la nube de granos. En los <b>acordes</b>, abre más el filtro de cada nota y le da resonancia; las rachas les añaden un mordisco de FM. | Cada nota, un planeador, que echa a andar. Con viento fuerte, muchos a la vez. |
-| **Temperatura** | <b>El modo de la escala</b>: con frío, oscuro; con calor, luminoso. Cambia mientras suena. | El color de acento, la tinta de lo que nace: en modos oscuros, casi el complementario; en luminosos, un vecino más claro. |
+| **Temperatura** | Nada: el modo de la escala, que antes ponía ella, lo pone ahora la claridad del día (las nubes, la noche y la lluvia). | El color de acento, la tinta de lo que nace: con frío, casi el complementario; con calor, un vecino más claro. |
 | **Lluvia**<br/><sub>milímetros y tipo</sub> | <b>Gotas</b> en instantes al azar, más con más lluvia. Con nieve son copos, suaves y largos; con granizo, piedras secas. | Cada gota, un parpadeo: tres celdas en fila que laten. |
 | **Tormenta**<br/><sub>código de tiempo</sub> | Cada <b>rayo</b> abre un instante el filtro de las nubes y trae su <b>trueno</b>, un golpe grave afinado en la tónica. | Cada trueno, polvo por todo el tablero. |
 | **Niebla**<br/><sub>visibilidad</sub> | La mezcla se apaga (el filtro se cierra) y crece la reverb. Con niebla espesa, una <b>sirena</b>. | Cada sirena, una línea desde el centro. Con el sonido apagado, el color se agrisa y la vida se calma. |
@@ -134,7 +134,7 @@ El mapa de punta a punta: cada dato, lo que hace en el sonido y lo que ese sonid
 
 | Dato | En el sonido | En la imagen |
 |---|---|---|
-| **Nubes**<br/><sub>cuánto cielo cubren</sub> | Un <b>paso bajo sobre toda la mezcla</b>: de 18 kHz con el cielo despejado a 500 Hz cubierto. | Cielo cubierto: color más gris, menos nacimientos y menos chispas. |
+| **Nubes**<br/><sub>cuánto cielo cubren</sub> | Un <b>paso bajo sobre toda la mezcla</b>: de 18 kHz con el cielo despejado a 500 Hz cubierto. Y <b>el modo de la escala</b>: a día más claro, más mayor (despejado, lidio; cubierto, eólico), con un escalón menos de noche, con lluvia y con temporal. | Cielo cubierto: color más gris, menos nacimientos y menos chispas. |
 | **Sol, luna, estrellas y planetas**<br/><sub>calculados con la hora y el lugar</sub> | <b>Destellos</b> por cada estrella a la vista (la nota por su puesto, el timbre por su color) y un tono quieto por planeta. De noche, más espacio y todo más oscuro. La estación alarga las notas en invierno. | Cada destello, un punto suelto lejos del centro, que titila y se apaga. |
 | **Aurora**<br/><sub>índice Kp, clima espacial</sub> | Un velo que casi nunca se monta: solo con actividad geomagnética. | Solo llega mezclado en lo que suena. |
 
@@ -201,7 +201,7 @@ Además de cada nota, la imagen lee un análisis continuo de lo que sale por los
 ### El color también suena
 
 - **El tono**, de la tónica del día. Sale del recorrido de la marea: del verde azulado de las mareas muertas al amarillo de las vivas. Cada acorde lo gira unos grados.
-- **El acento**, del modo de la escala. Es la tinta de lo que nace: en modos oscuros, casi el color complementario; en luminosos, un vecino más claro.
+- **El acento**, de la temperatura. Es la tinta de lo que nace: con frío, casi el color complementario; con calor, un vecino más claro.
 - **La saturación**, del brillo del sonido. Un sonido apagado, con el filtro cerrado o pocas voces, da una imagen más gris.
 
 ### Cómo se dibuja cada celda
