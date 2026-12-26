@@ -113,7 +113,7 @@ flowchart LR
 
 Funciona como un sintetizador modular: los datos son las fuentes de control, y las voces y los efectos son los módulos. El **periodo de la ola es el reloj** de todo: marca cuándo cambia el pad, cuándo entra un acorde y a qué tempo va la percusión.
 
-El **lead** canta una frase lenta cuando empieza una parte del día. Cada pocos minutos toca además un **solo**, con otro sonido, de metal con aire: casi siempre empieza con una frase de acordes, toca una frase por ola buscando las notas de cada acorde y, cuando los acordes callan, cierra a solas; alguno va entero a solas sobre el pad.
+El **lead** canta una frase lenta cuando empieza una parte del día. Cada pocos minutos toca además un **solo**, con otro sonido, de metal con aire: empieza cuando le toca, suenen o no acordes, y frasea a su pulso: si suena un acorde busca sus notas; si no, toca sobre el pad, y los acordes se le unen cuando llegan.
 
 Cada día se montan además de uno a tres módulos de **la pared**, de once posibles, y suena uno cada vez: un canon o un dúo sobre las frases del lead, un arpegio que sube o baja según crezca o mengüe el mar, un pulso al paso del segundo mar de fondo, y otros.
 
