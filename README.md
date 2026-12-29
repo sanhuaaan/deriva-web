@@ -102,6 +102,7 @@ flowchart LR
 | **Acordes** | El mar de fondo y la marea | En frases de hasta cuatro, uno por cresta de una serie de olas; luego callan |
 | **Campanas** | El mar de viento y el aire | Con mar de viento, en sus crestas |
 | **Melodía** | El mar de viento y el aire | Con viento de 3 km/h o más |
+| **Glitch** | El mar de viento y el aire | Con el viento racheado, por momentos de unos segundos; calla durante los solos |
 | **Lluvia** | El cielo | Con lluvia, nieve o granizo |
 | **Cielo** | El cielo | De noche, con estrellas y planetas a la vista |
 | **Clima** | El cielo | Trueno con tormenta; sirena con niebla |
@@ -137,7 +138,7 @@ El mapa de punta a punta: cada dato, lo que hace en el sonido y lo que ese sonid
 
 | Dato | En el sonido | En la imagen |
 |---|---|---|
-| **Viento**<br/><sub>velocidad, rachas y dirección</sub> | <b>La melodía del viento</b>: con más viento, más notas, más rápidas, más secas y con saltos. Las rachas desordenan el ritmo. La dirección, el paneo. También dispersa la nube de granos. En los <b>acordes</b>, abre más el filtro de cada nota y le da resonancia; las rachas les añaden un mordisco de FM. Al <b>solista</b> le da el soplo, y las rachas, el vibrato. | Cada nota, un planeador, que echa a andar. Con viento fuerte, muchos a la vez. |
+| **Viento**<br/><sub>velocidad, rachas y dirección</sub> | <b>La melodía del viento</b>: con más viento, más notas, más rápidas, más secas y con saltos. Las rachas desordenan el ritmo. La dirección, el paneo. También dispersa la nube de granos. En los <b>acordes</b>, abre más el filtro de cada nota y le da resonancia; las rachas les añaden un mordisco de FM. Al <b>solista</b> le da el soplo, y las rachas, el vibrato. Con el viento racheado aparece el <b>glitch</b>: ráfagas de percusión muy rápida, de ruido digital, al compás de la percusión; vienen por momentos y callan. | Cada nota, un planeador, que echa a andar. Con viento fuerte, muchos a la vez. |
 | **Temperatura** | Ya no pone el modo de la escala (lo pone la claridad del día). Matiza el carácter: con calor, todo más abierto y brillante; con frío, más cerrado, con más reverb y más sub. | El color de acento, la tinta de lo que nace: con frío, casi el complementario; con calor, un vecino más claro. |
 | **Lluvia**<br/><sub>milímetros y tipo</sub> | <b>Gotas</b> en instantes al azar, más con más lluvia. Con nieve son copos, suaves y largos; con granizo, piedras secas. | Cada gota, un parpadeo: tres celdas en fila que laten. |
 | **Tormenta**<br/><sub>código de tiempo</sub> | Cada <b>rayo</b> abre un instante el filtro de las nubes y trae su <b>trueno</b>, un golpe grave afinado en la tónica. | Cada trueno, polvo por todo el tablero. |
