@@ -102,7 +102,7 @@ flowchart LR
 | **Acordes** | El mar de fondo y la marea | En frases de hasta cuatro, uno por cresta de una serie de olas; luego callan |
 | **Campanas** | El mar de viento y el aire | Con mar de viento, en sus crestas |
 | **Melodía** | El mar de viento y el aire | Con viento de 3 km/h o más |
-| **Glitch** | El mar de viento y el aire | Con el viento racheado, por momentos de unos segundos; calla durante los solos |
+| **Glitch** | El mar de viento y el aire | Con rachas 15 km/h por encima del viento medio, por momentos de unos segundos; calla durante los solos |
 | **Lluvia** | El cielo | Con lluvia, nieve o granizo |
 | **Cielo** | El cielo | De noche, con estrellas y planetas a la vista |
 | **Clima** | El cielo | Trueno con tormenta; sirena con niebla |
