@@ -141,7 +141,7 @@ El mapa de punta a punta: cada dato, lo que hace en el sonido y lo que ese sonid
 | **Temperatura** | Ya no pone el modo de la escala (lo pone la claridad del día). Matiza el carácter: con calor, todo más abierto y brillante; con frío, más cerrado, con más reverb y más sub. | El color de acento, la tinta de lo que nace: con frío, casi el complementario; con calor, un vecino más claro. |
 | **Lluvia**<br/><sub>milímetros y tipo</sub> | <b>Gotas</b> en instantes al azar, más con más lluvia. Con nieve son copos, suaves y largos; con granizo, piedras secas. | Cada gota, un parpadeo: tres celdas en fila que laten. |
 | **Tormenta**<br/><sub>código de tiempo</sub> | Cada <b>rayo</b> abre un instante el filtro de las nubes y trae su <b>trueno</b>, un golpe grave afinado en la tónica. | Cada trueno, polvo por todo el tablero. |
-| **Niebla**<br/><sub>visibilidad</sub> | La mezcla se apaga (el filtro se cierra) y crece la reverb. Con niebla, una <b>sirena</b>. | Cada sirena, una línea desde el centro. Con el sonido apagado, el color se agrisa y la vida se calma. |
+| **Niebla**<br/><sub>visibilidad</sub> | Mucho antes de la niebla, <b>difumina los acordes</b>: con el aire limpio suenan nítidos; con bruma pierden el ataque y queda solo su reverb. Con niebla de verdad, la mezcla se apaga (el filtro se cierra) y crece la reverb, y suena una <b>sirena</b>. | Cada sirena, una línea desde el centro. Con el sonido apagado, el color se agrisa y la vida se calma. |
 | **Presión**<br/><sub>anticiclón o borrasca</sub> | El <b>ancho del pulso</b> de los acordes, cuando su forma es la cuadrada: con anticiclón, ancha y hueca; con borrasca, estrecha y nasal. También empuja el carácter del día. | No siembra nada propio: llega con las notas de los acordes. |
 | **Humedad y punto de rocío** | Si ese día están montados en la pared: con aire húmedo, la frase del lead se repite en <b>canon</b> hasta tres veces; y lo cerca que esté la temperatura del rocío fija el intervalo de un <b>dúo</b>. | Un parpadeo por cada nota del canon y del dúo. |
 
@@ -157,7 +157,7 @@ El mapa de punta a punta: cada dato, lo que hace en el sonido y lo que ese sonid
 
 | Dato | En el sonido | En la imagen |
 |---|---|---|
-| **Ajetreo de la ciudad**<br/><sub>NO2 del tráfico, medido</sub> | <b>La percusión</b>: cuántos golpes y su volumen. Por debajo de un 8 %, calla. Y cuántas notas de cada acorde suenan. Toca al tempo de la ola: la ciudad no trae reloj propio. | Cada golpe grave, un anillo pequeño en el centro. Cada madera, una pareja de celdas que muere enseguida. Cada roce, polvo por fuera. |
+| **Ajetreo de la ciudad**<br/><sub>NO2 del tráfico, medido</sub> | <b>La percusión</b>: cuántos golpes y su volumen. Por debajo de un 8 %, calla. Y cuántas notas de cada acorde suenan, y <b>cuánto se satura su reverb</b>: de madrugada, limpia; en hora punta, rota, una masa. Toca al tempo de la ola: la ciudad no trae reloj propio. | Cada golpe grave, un anillo pequeño en el centro. Cada madera, una pareja de celdas que muere enseguida. Cada roce, polvo por fuera. |
 | **Bicis públicas**<br/><sub>Dbizi: las que se cogen y se dejan, al minuto</sub> | <b>Golpes de ruido en la percusión</b>, uno por bici: seco y agudo si la cogen, más grave y largo si la dejan. Caen a contratiempo, repartidos por el minuto siguiente, del lado de su estación. Suenan aunque el resto de la percusión calle; entonces, más lejos, casi todo eco. | Polvo por fuera, como los roces. |
 
 ### El día
