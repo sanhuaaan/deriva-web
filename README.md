@@ -150,7 +150,7 @@ El mapa de punta a punta: cada dato, lo que hace en el sonido y lo que ese sonid
 
 | Dato | En el sonido | En la imagen |
 |---|---|---|
-| **Nubes**<br/><sub>cuánto cielo cubren</sub> | Un <b>paso bajo sobre toda la mezcla</b>: de 18 kHz con el cielo despejado a entre 1500 y 600 Hz cubierto, según lo oscuro que esté el día. La lluvia no pasa por él. Lo abierto del filtro del <b>solista</b> sale también de la claridad. Y <b>el modo de la escala</b>: a día más claro, más mayor (despejado, lidio; cubierto, eólico), con un escalón menos de noche, con lluvia y con temporal. | Cielo cubierto: color más gris, menos nacimientos y menos chispas. |
+| **Nubes**<br/><sub>cuánto cielo cubren</sub> | Un <b>paso bajo sobre toda la mezcla</b>: de 18 kHz con el cielo despejado a entre 1500 y 600 Hz cubierto, según lo oscuro que esté el día. La lluvia y el glitch no pasan por él. Lo abierto del filtro del <b>solista</b> sale también de la claridad. Y <b>el modo de la escala</b>: a día más claro, más mayor (despejado, lidio; cubierto, eólico), con un escalón menos de noche, con lluvia y con temporal. | Cielo cubierto: color más gris, menos nacimientos y menos chispas. |
 | **Sol, luna, estrellas y planetas**<br/><sub>calculados con la hora y el lugar</sub> | <b>Destellos</b> por cada estrella a la vista (la nota por su puesto, el timbre por su color) y un tono quieto por planeta. De noche, más espacio y todo más oscuro. La estación alarga las notas en invierno. | Cada destello, un punto suelto lejos del centro, que titila y se apaga. |
 | **Aurora**<br/><sub>índice Kp, clima espacial</sub> | Un velo que casi nunca se monta: solo con actividad geomagnética. | Solo llega mezclado en lo que suena. |
 
@@ -159,7 +159,7 @@ El mapa de punta a punta: cada dato, lo que hace en el sonido y lo que ese sonid
 | Dato | En el sonido | En la imagen |
 |---|---|---|
 | **Ajetreo de la ciudad**<br/><sub>NO2 del tráfico, medido</sub> | <b>La percusión</b>: cuántos golpes y su volumen. Por debajo de un 8 %, calla. Y cuántas notas de cada acorde suenan. Toca al tempo de la ola: la ciudad no trae reloj propio. | Cada golpe grave, un anillo pequeño en el centro. Cada madera, una pareja de celdas que muere enseguida. Cada roce, polvo por fuera. |
-| **Bicis públicas**<br/><sub>Dbizi: las que se cogen y se dejan, al minuto</sub> | <b>Golpes de ruido en la percusión</b>, uno por bici: seco y agudo si la cogen, más grave y largo si la dejan. Caen a contratiempo, repartidos por el minuto siguiente, del lado de su estación. Suenan aunque el resto de la percusión calle; entonces, más lejos, casi todo eco. | Polvo por fuera, como los roces. |
+| **Bicis públicas**<br/><sub>Dbizi: las que se cogen y se dejan, al minuto</sub> | <b>Golpes de ruido en la percusión</b>, uno por bici: seco y agudo si la cogen, más grave y largo si la dejan. Caen a contratiempo, repartidos por el minuto siguiente, del lado de su estación. Suenan aunque el resto de la percusión calle; entonces, más lejos, casi todo eco. | La bici que se coge, un trazo corto hacia fuera; la que se deja, un bloque que se queda quieto. Las dos, del lado de su estación. |
 
 ### El día
 
