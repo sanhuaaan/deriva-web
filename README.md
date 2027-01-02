@@ -210,7 +210,7 @@ Además de cada nota, la imagen lee un análisis continuo de lo que sale por los
 
 | Del sonido | Qué es | En la imagen |
 |---|---|---|
-| **Nivel** | Cuánto suena | El ritmo de la vida: de 5,4 a 26 generaciones por segundo. En silencio, se para |
+| **Nivel** | Cuánto suena | El ritmo de la vida: de 2,7 a 19 generaciones por segundo. En silencio, se para |
 | **Graves** | Menos de 200 Hz | Empujan el ritmo hasta un 40 % y engordan las celdas adultas: `{}` y `@@` |
 | **Agudos** | Más de 2 kHz | Chispas: nacimientos sueltos que mueren enseguida si no tienen compañía |
 | **Brillo** | Dónde está el centro del espectro | La regla se vuelve más inquieta (deja nacer también con 6 vecinas) y el color, más saturado |
